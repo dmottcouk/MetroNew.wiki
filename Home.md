@@ -6,19 +6,19 @@ This is a metronome program
 
 # Screenshots
 
-Top screen  
+Control screen  
 
-![](https://github.com/dmottcouk/RadioFinder/raw/master/Doc/Topscreen.png)
+![](https://github.com/dmottcouk/MetroNew/raw/master/Doc/controlscreen1.png)
 
-Help screen
+Lights/Sound screen
 
-![](https://github.com/dmottcouk/RadioFinder/raw/master/Doc/Helpscreen.png)
+![](https://github.com/dmottcouk/MetroNew/raw/master/Doc/lightsscreen.png)
 
-Listing  
+Preset tempos option 
 
-![](https://github.com/dmottcouk/RadioFinder/raw/master/Doc/Listing.png)
+![](https://github.com/dmottcouk/MetroNew/raw/master/Doc/presettempos.png)
 
-Details screen
+Control and Lights fragments on tablet
 
-![](https://github.com/dmottcouk/RadioFinder/raw/master/Doc/Detailscreen.png)
+![](https://github.com/dmottcouk/MetroNew/raw/master/Doc/tabletscreen2.png)
 
